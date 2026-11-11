@@ -1,0 +1,6 @@
+packs/
+inputs/
+*.npz
+*.zip
+__pycache__/
+*.pyc
